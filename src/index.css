@@ -1,8 +1,26 @@
+@import url('https://fonts.googleapis.com');
 @import "tailwindcss";
 
-@layer base{
-  body {
-  font-family: 'Nunito', sans-serif;
+@theme {
+  --font-nunito: "Nunito", sans-serif;
+  --font-inter: "Inter", sans-serif;
 }
+
+@layer utilities{
+  .slideFromTop{
+    animation-name: slideFromTop;
+    animation-fill-mode: both;
+    animation-duration: 300ms;
+  }
+  @keyframes slideFromTop {
+    from{
+      opacity: 0;
+      transform: translateY(-1rem);
+    }
+    to{
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
 }
 

@@ -4,9 +4,9 @@ import TopHeader from "./components/TopHeader"
 function App() {
   
   return (
-    <div className="w-full">
-      <TopHeader/>
-      <Header/>
+    <div className="min-h-screen overflow-hidden">
+     <TopHeader />
+     <Header />
     </div>
   )
 }
